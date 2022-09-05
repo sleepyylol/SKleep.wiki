@@ -3,7 +3,7 @@
 Skleep is a Skript addon that allows you to control more with sleeping in Minecraft.
 
 ## Getting Started
-Let's start off by making an easy script to force a player to sleep in a bed at a certain location
+Let's start off by making an easy script to force a player to sleep at a certain location
 
 We'll start reading our syntax. If you don't know how to read Skript Syntax. We highly suggest you read this tutorial. - [https://skripthub.net/tutorials/21](https://skripthub.net/tutorials/21)
 <br/><br/>
