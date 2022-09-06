@@ -1,6 +1,4 @@
-# Welcome to the SKleep wiki!
-
-Skleep is a Skript addon that allows you to control more with sleeping in Minecraft.
+**Skleep** is a [Skript](https://github.com/SkriptLang/Skript) addon that allows you to control more with sleeping in Minecraft.
 
 ## Getting Started
 
