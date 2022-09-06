@@ -12,8 +12,10 @@ The `onBedEnterEvent` and `onBedLeaveEvent` is a good way to detect if a player 
 ## Writing Code
 
 We can start off by forcing a player to sleep at a location once they trigger the `onPlayerJoinEvent`.<b/><b/>
-```on join: #This will run once a player joins the server.
-    force the player to sleep at {var} #This will force the player to sleep at the set variable location, which in this case is a bed.```
+```
+on join: #This will run once a player joins the server.
+    force the player to sleep at {var} #This will force the player to sleep at the set variable location, which in this case is a bed.
+```
 
 ## Advanced Syntax
 Coming Soon
