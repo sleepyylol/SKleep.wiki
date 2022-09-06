@@ -7,10 +7,13 @@ We'll start reading our syntax. If you don't know how to read Skript Syntax. We 
 `(force|make) [the] %player% [to] sleep at [the] %location%`<br/><br/>
 What this syntax does is force the player to sleep at a set location. You can use a certain location using the location function or you can also set a variable to the wanted location. You are also able to sleep in something other than a bed, to give off a different scenario. Such as being homeless, etc.
 
-The `OnBedEnterEvent` and `OnBedLeaveEvent` is a good way to detect if a player or entity has entered or left a bed. You can easily change the behavior of beds this way such as making a player wait longer before it eventually skips to day, canceling the `OnBedEnterEvent` entirely, etc.
+The `onBedEnterEvent` and `onBedLeaveEvent` is a good way to detect if a player or entity has entered or left a bed. You can easily change the behavior of beds this way such as making a player wait longer before it eventually skips to day, canceling the `onBedEnterEvent` entirely, etc.
 
 ## Writing Code
-Coming Soon
+
+We can start off by forcing a player to sleep at a location once they trigger the `onPlayerJoinEvent`.<b/><b/>
+```on join: #This will run once a player joins the server.
+    force the player to sleep at {var} #This will force the player to sleep at the set variable location, which in this case is a bed.```
 
 ## Advanced Syntax
 Coming Soon
