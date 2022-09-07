@@ -22,8 +22,8 @@ on join: #This will run once a player joins the server.
 
 ## Advanced Syntax
 
-`set [the] time to sleep to %integer%`<br/>
-Sets the time to sleep to a certain second
+`set [the] time to sleep to %timespan%`<br/>
+Sets the time a player has to sleep before the player can skip the night
 
 ## Troubleshooting
 Coming Soon
