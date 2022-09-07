@@ -9,6 +9,9 @@ What this syntax does is force the player to sleep at a set location. You can us
 
 The `PlayerBedEnterEvent` and `PlayerBedLeaveEvent` is a good way to detect if a player or entity has entered or left a bed. You can easily change the behavior of beds this way such as making a player wait longer before it eventually skips to day, canceling the `PlayerBedEnterEvent` entirely, etc.
 
+`%location% (is|does) [the] bed work[s]`<br/>
+This condition checks if the bed will allow the player to sleep or will explode.
+
 ## Writing Code
 
 We can start off by forcing a player to sleep at a location once they trigger the `PlayerJoinEvent`.<b/><b/>
