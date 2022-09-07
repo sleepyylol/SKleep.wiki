@@ -21,7 +21,9 @@ on join: #This will run once a player joins the server.
 ```
 
 ## Advanced Syntax
-Coming Soon
+
+`set [the] time to sleep to %integer%`
+Sets the time to sleep to a certain second
 
 ## Troubleshooting
 Coming Soon
